@@ -12,6 +12,22 @@
   },
   "dependencies": {
     "js-yaml": "4.3.3",
-    "screeps": "^4.3.3"
+    "screeps": "https://github.com/tiennou/screeps#dev"
+  },
+  "overrides": {
+    "@screeps/backend": "https://github.com/tiennou/backend-local#dev",
+    "@screeps/common": "https://github.com/tiennou/common#dev",
+    "@screeps/driver": "https://github.com/tiennou/driver#dev",
+    "@screeps/engine": "https://github.com/tiennou/engine#dev",
+    "@screeps/launcher": "https://github.com/tiennou/launcher#dev",
+    "@screeps/storage": "https://github.com/tiennou/storage#dev"
+  },
+  "allowScripts": {
+    "github:tiennou/screeps#65ce5bcc0a9053310b69c0efab5a7f270b211fc0": true,
+    "github:tiennou/driver#e5c62a8440c382ed376aee2aa2a7f718faa2913d": true,
+    "github:tiennou/engine#6048838a28f1ed63a72dfb8c55092d2eba57ebe8": true,
+    "github:laverdet/isolated-vm#cb93efcc1881c826ee98ad34e66955c08713acb2": true,
+    "uglifyjs-webpack-plugin@0.4.6": true,
+    "es5-ext@0.10.64": true
   }
 }
